@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CENTRAL ARCHIVE</title>
+  <style>
+    body {
+      background-color: black;
+      color: #00ff99;
+      font-family: monospace;
+      text-align: center;
+      padding-top: 100px;
+    }
+    input {
+      background: black;
+      border: 1px solid #00ff99;
+      color: #00ff99;
+      padding: 10px;
+      font-family: monospace;
+    }
+    button {
+      margin-top: 10px;
+      background: black;
+      border: 1px solid #00ff99;
+      color: #00ff99;
+      padding: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>CENTRAL ARCHIVE NODE 04</h1>
+<p>AUTHENTICATION REQUIRED</p>
+
+<input type="password" id="pass" placeholder="ENTER CLEARANCE CODE">
+<br>
+<button onclick="checkPassword()">VERIFY</button>
+
+<p id="result"></p>
+
+<script>
+function checkPassword() {
+  let input = document.getElementById("pass").value;
+
+  if (input === "GREENPEASANTCANTFLY") {
+    document.getElementById("result").innerHTML =
+      "ACCESS GRANTED<br><a href='poster.jpg'>VIEW FILE</a>";
+  } else {
+    document.getElementById("result").innerHTML =
+      "ACCESS DENIED";
+  }
+}
+</script>
+
+</body>
+</html>
